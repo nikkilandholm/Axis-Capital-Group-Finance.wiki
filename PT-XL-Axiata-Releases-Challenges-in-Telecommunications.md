@@ -9,10 +9,13 @@ Let’s take Indonesia as one of the examples.
 In an interview with XL Axiata, they have admitted to certain challenges that the company has been experiencing in the past few years of operation.
 
 **1.	Information Technology Cost**
+
 Although being in the technological times, the cost of managing and availing of modern technology can still be a pain in the pocket. With the fast shift of the market, every telecommunication company and operators need to adapt and flow along with the change and the development which sometimes incur huge amount of money. The constant change of technological attributes to cater to the present demands requires a lot of preparations and outlook. By utilizing reboot to restore software, telecommunication service providers can significantly lower the costs associated with IT support and the revenue loss associated with system downtime.
 
 **2.	Being able to compete**
+
 Businesses must also ensure that they stand out among their competition by offering varied, better services to customers and build a brand known for innovation. A great challenge is to offer different varieties of services which can be accepted by the market
 
 **3.	Customer complaints**
+
 Part of the role of businesses in the telecommunications sector is to deal with less than satisfied customers and provide solutions that solve issues experienced. On a global scale, 48 percent of all callers lose their tempers while communicating with service agents. A main reason for customer concern is inadequate services, therefore it is important that telecom agents provide a high level of service when customers call for assistance.
